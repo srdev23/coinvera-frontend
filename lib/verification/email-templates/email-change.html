@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verify Your New Email Address</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; background-color: #f9fafb; color: #111827;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+    <tr>
+      <td style="padding: 20px 0;">
+        <table align="center" width="600" cellspacing="0" cellpadding="0" border="0" style="background-color: #ffffff; border-radius: 8px; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1); margin: 0 auto;">
+          <!-- Header -->
+          <tr>
+            <td style="padding: 30px 40px; text-align: center; border-bottom: 1px solid #e5e7eb;">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td style="text-align: center;">
+                    <img src="{{logoLink}}" alt="Coinvera Logo" width="40" height="40" style="display: inline-block; vertical-align: middle;">
+                    <span style="display: inline-block; vertical-align: middle; font-size: 24px; font-weight: bold; margin-left: 10px; color: #111827;">Coinvera</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          
+          <!-- Content -->
+          <tr>
+            <td style="padding: 40px;">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td>
+                    <h1 style="margin: 0 0 20px; font-size: 24px; line-height: 32px; font-weight: bold; color: #111827;">Verify Your New Email Address</h1>
+                    <p style="margin: 0 0 24px; font-size: 16px; line-height: 24px; color: #4b5563;">
+                      You recently requested to change your email address for your Coinvera account from <strong>{{currentEmail}}</strong> to <strong>{{email}}</strong>. Please verify this new email address by clicking the button below:
+                    </p>
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                      <tr>
+                        <td align="center">
+                          <table border="0" cellspacing="0" cellpadding="0">
+                            <tr>
+                              <td align="center" style="border-radius: 4px;" bgcolor="#3b82f6">
+                                <a href="{{verificationLink}}" target="_blank" style="font-size: 16px; font-family: Arial, sans-serif; color: #ffffff; text-decoration: none; border-radius: 4px; padding: 12px 24px; border: 1px solid #3b82f6; display: inline-block; font-weight: bold;">Verify Email Address</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                    <p style="margin: 24px 0 0; font-size: 16px; line-height: 24px; color: #4b5563;">
+                      If you're having trouble with the button above, copy and paste the URL below into your web browser:
+                    </p>
+                    <p style="margin: 8px 0 24px; font-size: 14px; line-height: 22px; color: #6b7280; word-break: break-all;">
+                      {{verificationLink}}
+                    </p>
+                    <p style="margin: 0 0 24px; font-size: 16px; line-height: 24px; color: #4b5563;">
+                      This link will expire in 24 hours. If you didn't request this change, please contact our support team immediately.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          
+          <!-- Security Notice -->
+          <tr>
+            <td style="padding: 0 40px 40px;">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color: #f9fafb; border-radius: 8px; padding: 16px;">
+                <tr>
+                  <td>
+                    <p style="margin: 0; font-size: 14px; line-height: 20px; color: #4b5563;">
+                      <strong>Security Notice:</strong> If you didn't initiate this email change, someone may be trying to access your account. Please secure your account by changing your password immediately.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          
+          <!-- Footer -->
+          <tr>
+            <td style="padding: 24px 40px; text-align: center; border-top: 1px solid #e5e7eb; background-color: #f9fafb; border-bottom-left-radius: 8px; border-bottom-right-radius: 8px;">
+              <p style="margin: 0 0 16px; font-size: 14px; line-height: 20px; color: #6b7280;">
+                &copy; {{year}} Coinvera. All rights reserved.
+              </p>
+              <p style="margin: 0; font-size: 14px; line-height: 20px; color: #6b7280;">
+                If you have any questions, please contact our <a href="mailto:support@api-platform-example.com" style="color: #3b82f6; text-decoration: none;">support team</a>.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

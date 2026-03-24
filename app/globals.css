@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base colors - Slightly off-white for background */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    /* Card colors - Pure white for cards to contrast with off-white background */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --card-hover: 0 0% 98%;
+
+    /* Popover colors */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Primary colors - Vibrant blue */
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Secondary colors - Light gray with slight blue tint */
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 222 47% 11%;
+
+    /* Muted colors - More visible in light mode */
+    --muted: 214 32% 91%;
+    --muted-foreground: 215 25% 27%;
+
+    /* Accent colors - Light blue tint for accents */
+    --accent: 217 33% 93%;
+    --accent-foreground: 222 47% 11%;
+
+    /* Destructive colors */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Border and input - Darker border for better visibility */
+    --border: 214.3 31.8% 86%;
+    --input: 214.3 31.8% 86%;
+    --ring: 221.2 83.2% 53.3%;
+
+    /* Radius */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Base colors - Darker background for better contrast */
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    /* Card colors - Slightly lighter than background for contrast */
+    --card: 223 47% 14%;
+    --card-foreground: 210 40% 98%;
+    --card-hover: 223 47% 16%;
+
+    /* Popover colors */
+    --popover: 223 47% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Primary colors - Brighter in dark mode for visibility */
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222 47% 11%;
+
+    /* Secondary colors */
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    /* Muted colors */
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    /* Accent colors */
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    /* Destructive colors */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Border and input */
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .dashboard-sidebar {
+    @apply bg-card border-r border-border shadow-sm;
+  }
+
+  .dashboard-content {
+    @apply bg-background;
+  }
+
+  .dashboard-card {
+    @apply bg-card text-card-foreground rounded-lg border shadow-sm hover:shadow-md transition-all duration-200;
+  }
+
+  /* Enhanced card styles for better contrast */
+  .feature-card {
+    @apply bg-card text-card-foreground rounded-xl border border-border shadow-sm hover:shadow-md transition-all duration-200;
+  }
+
+  .pricing-card {
+    @apply bg-card text-card-foreground rounded-xl border border-border shadow-sm hover:shadow-md transition-all duration-200;
+  }
+
+  .pricing-card-popular {
+    @apply border-primary/50 shadow-md;
+  }
+
+  /* Section backgrounds for better contrast */
+  .section-alt {
+    @apply bg-muted/50;
+  }
+
+  .section-primary {
+    @apply bg-primary/5;
+  }
+
+  /* Hero section with gradient */
+  .hero-gradient {
+    @apply bg-gradient-to-b from-background via-background to-muted/30;
+  }
+}
